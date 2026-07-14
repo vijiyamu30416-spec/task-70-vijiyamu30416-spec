@@ -1,0 +1,3 @@
+1 | Ram | 47000 | Normal
+2 | Sita | 60000 | High Income
+3 | Arun | 68000 | High Income
